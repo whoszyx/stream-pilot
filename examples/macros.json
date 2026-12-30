@@ -1,0 +1,20 @@
+{
+  "macros": {
+    "hype": {
+      "description": "Title card + unmute + gameplay scene",
+      "steps": [
+        { "action": "set_text", "input": "Title Text", "text": "HYPE TRAIN" },
+        { "action": "unmute" },
+        { "action": "switch_scene", "scene": "Gameplay" }
+      ]
+    },
+    "raid-incoming": {
+      "description": "Welcome raiders: title card, unmute, just chatting",
+      "steps": [
+        { "action": "set_text", "input": "Title Text", "text": "WELCOME RAIDERS!" },
+        { "action": "unmute" },
+        { "action": "switch_scene_any", "scenes": ["Just Chatting", "Main"] }
+      ]
+    }
+  }
+}

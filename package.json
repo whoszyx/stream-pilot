@@ -1,0 +1,38 @@
+{
+  "name": "stream-pilot",
+  "version": "0.1.0",
+  "description": "Your AI copilot for OBS Studio \u2014 workflow-first MCP tools, macros and scene packs for streamers.",
+  "type": "module",
+  "bin": {
+    "stream-pilot": "./bin/stream-pilot.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node ./bin/stream-pilot.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "obs",
+    "obs-studio",
+    "mcp",
+    "model-context-protocol",
+    "streaming",
+    "twitch",
+    "youtube",
+    "ai",
+    "macros"
+  ],
+  "license": "MIT",
+  "author": "zyx",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/whoszyx/stream-pilot.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0d17"/>
+      <stop offset="1" stop-color="#1b1030"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb020"/>
+      <stop offset="1" stop-color="#ff5c39"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <circle cx="1120" cy="60" r="180" fill="#ffb020" opacity="0.07"/>
+  <circle cx="120" cy="360" r="140" fill="#ff5c39" opacity="0.07"/>
+  <!-- live dot -->
+  <circle cx="150" cy="118" r="14" fill="#ff3b30"/>
+  <circle cx="150" cy="118" r="26" fill="none" stroke="#ff3b30" stroke-width="3" opacity="0.45"/>
+  <text x="195" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff" letter-spacing="6">LIVE</text>
+  <text x="140" y="235" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="96" font-weight="800" fill="#ffffff">Stream<tspan fill="url(#accent)">Pilot</tspan></text>
+  <text x="144" y="300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" fill="#c9c9d9">Your AI copilot for OBS Studio — say it, stream it.</text>
+  <text x="144" y="350" font-family="Consolas, monospace" font-size="24" fill="#8a8aa3">"panic button!"  ·  "clip that"  ·  "run my starting soon sequence"</text>
+</svg>

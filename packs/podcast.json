@@ -1,0 +1,39 @@
+{
+  "name": "podcast",
+  "title": "Podcast",
+  "description": "Podcast/interview layout: Starting Soon, Interview with guest lower-thirds, Break and Ending scenes.",
+  "author": "stream-pilot",
+  "version": "1.0.0",
+  "scenes": [
+    {
+      "name": "Starting Soon",
+      "sources": [
+        { "name": "Starting Soon Background", "type": "color", "color": "#0f1a1a" },
+        { "name": "Starting Soon Title", "type": "text", "text": "STARTING SOON" },
+        { "name": "Episode Title", "type": "text", "text": "Episode 1 — " }
+      ]
+    },
+    {
+      "name": "Interview",
+      "sources": [
+        { "name": "Host Lower Third", "type": "text", "text": "Host" },
+        { "name": "Guest Lower Third", "type": "text", "text": "Guest" },
+        { "name": "Topic Text", "type": "text", "text": "" }
+      ]
+    },
+    {
+      "name": "Break",
+      "sources": [
+        { "name": "Break Background", "type": "color", "color": "#0f1a1a" },
+        { "name": "Break Title", "type": "text", "text": "SHORT BREAK" }
+      ]
+    },
+    {
+      "name": "Ending",
+      "sources": [
+        { "name": "Ending Background", "type": "color", "color": "#0f1a1a" },
+        { "name": "Ending Title", "type": "text", "text": "THANKS FOR LISTENING" }
+      ]
+    }
+  ]
+}

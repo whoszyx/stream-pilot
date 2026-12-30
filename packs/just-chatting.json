@@ -1,0 +1,38 @@
+{
+  "name": "just-chatting",
+  "title": "Just Chatting",
+  "description": "Talk-show layout: Starting Soon, Just Chatting with topic lower-third, BRB and Ending scenes.",
+  "author": "stream-pilot",
+  "version": "1.0.0",
+  "scenes": [
+    {
+      "name": "Starting Soon",
+      "sources": [
+        { "name": "Starting Soon Background", "type": "color", "color": "#181022" },
+        { "name": "Starting Soon Title", "type": "text", "text": "STARTING SOON" },
+        { "name": "Starting Soon Subtitle", "type": "text", "text": "Chat, say hi while we warm up!" }
+      ]
+    },
+    {
+      "name": "Just Chatting",
+      "sources": [
+        { "name": "Topic Text", "type": "text", "text": "Today's topic: " },
+        { "name": "Lower Third", "type": "text", "text": "your name here" }
+      ]
+    },
+    {
+      "name": "BRB",
+      "sources": [
+        { "name": "BRB Background", "type": "color", "color": "#181022" },
+        { "name": "BRB Title", "type": "text", "text": "BE RIGHT BACK" }
+      ]
+    },
+    {
+      "name": "Ending",
+      "sources": [
+        { "name": "Ending Background", "type": "color", "color": "#181022" },
+        { "name": "Ending Title", "type": "text", "text": "THANKS FOR HANGING OUT" }
+      ]
+    }
+  ]
+}

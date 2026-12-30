@@ -1,0 +1,40 @@
+{
+  "name": "gaming",
+  "title": "Gaming",
+  "description": "Classic gaming stream layout: Starting Soon, Gameplay with title card, BRB and Ending scenes.",
+  "author": "stream-pilot",
+  "version": "1.0.0",
+  "scenes": [
+    {
+      "name": "Starting Soon",
+      "sources": [
+        { "name": "Starting Soon Background", "type": "color", "color": "#101018" },
+        { "name": "Starting Soon Title", "type": "text", "text": "STARTING SOON" },
+        { "name": "Starting Soon Subtitle", "type": "text", "text": "Grab a drink, we go live in a few minutes!" }
+      ]
+    },
+    {
+      "name": "Gameplay",
+      "sources": [
+        { "name": "Title Text", "type": "text", "text": "Ranked grind — road to Diamond" },
+        { "name": "Now Playing", "type": "text", "text": "" }
+      ]
+    },
+    {
+      "name": "BRB",
+      "sources": [
+        { "name": "BRB Background", "type": "color", "color": "#14141f" },
+        { "name": "BRB Title", "type": "text", "text": "BE RIGHT BACK" },
+        { "name": "BRB Subtitle", "type": "text", "text": "Stretch break — don't go anywhere!" }
+      ]
+    },
+    {
+      "name": "Ending",
+      "sources": [
+        { "name": "Ending Background", "type": "color", "color": "#101018" },
+        { "name": "Ending Title", "type": "text", "text": "THANKS FOR WATCHING" },
+        { "name": "Ending Subtitle", "type": "text", "text": "See you next stream!" }
+      ]
+    }
+  ]
+}
