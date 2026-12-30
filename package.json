@@ -1,6 +1,6 @@
 {
   "name": "stream-pilot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Your AI copilot for OBS Studio \u2014 workflow-first MCP tools, macros and scene packs for streamers.",
   "type": "module",
   "bin": {
