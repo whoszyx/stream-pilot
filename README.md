@@ -35,7 +35,17 @@ Requires **Node.js 20+** and **OBS Studio 28+** (obs-websocket is built in).
 
 1. In OBS: **Tools → WebSocket Server Settings** → check **Enable WebSocket server**.
    Note the port (default `4455`) and password if you set one.
-2. Add StreamPilot to your MCP client:
+2. Clone it and install:
+
+```bash
+git clone https://github.com/whoszyx/stream-pilot.git
+cd stream-pilot
+npm install
+```
+
+3. Add StreamPilot to your MCP client, pointing at the cloned folder
+   (replace `/absolute/path/to/stream-pilot` with your real path —
+   on Windows use forward slashes, e.g. `C:/stream-pilot`):
 
 **Claude Desktop** (`claude_desktop_config.json`):
 
@@ -43,8 +53,8 @@ Requires **Node.js 20+** and **OBS Studio 28+** (obs-websocket is built in).
 {
   "mcpServers": {
     "stream-pilot": {
-      "command": "npx",
-      "args": ["-y", "stream-pilot"],
+      "command": "node",
+      "args": ["/absolute/path/to/stream-pilot/bin/stream-pilot.js"],
       "env": {
         "OBS_WEBSOCKET_URL": "ws://localhost:4455",
         "OBS_WEBSOCKET_PASSWORD": "your-obs-websocket-password"
@@ -60,21 +70,12 @@ Requires **Node.js 20+** and **OBS Studio 28+** (obs-websocket is built in).
 {
   "mcpServers": {
     "stream-pilot": {
-      "command": "npx",
-      "args": ["-y", "stream-pilot"],
+      "command": "node",
+      "args": ["/absolute/path/to/stream-pilot/bin/stream-pilot.js"],
       "env": { "OBS_WEBSOCKET_PASSWORD": "your-obs-websocket-password" }
     }
   }
 }
-```
-
-Or run from source:
-
-```bash
-git clone https://github.com/whoszyx/stream-pilot.git
-cd stream-pilot
-npm install
-npm start
 ```
 
 Then ask your assistant: *"Check my stream health"* or *"Install the gaming scene pack"*.
