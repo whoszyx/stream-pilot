@@ -2,6 +2,8 @@
 
 **Your AI copilot for OBS Studio — say it, stream it.**
 
+[![npm version](https://img.shields.io/npm/v/stream-pilot.svg)](https://www.npmjs.com/package/stream-pilot) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ![StreamPilot banner](assets/banner.svg)
 
 StreamPilot is an [MCP](https://modelcontextprotocol.io) server that lets your AI assistant
